@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 70" role="img" aria-labelledby="title">
+  <title id="title">NEKADR Photography</title>
+  <g fill="#22221f" text-anchor="middle">
+    <text x="95" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="55" letter-spacing="-4" textLength="148" lengthAdjust="spacingAndGlyphs">nekadr<tspan fill="#a76145">.</tspan></text>
+    <path d="M22 53h146" stroke="#22221f" stroke-width="1"/>
+    <text x="95" y="65" font-family="Arial, sans-serif" font-size="8" letter-spacing="3.3" textLength="116" lengthAdjust="spacingAndGlyphs">PHOTOGRAPHY</text>
+  </g>
+</svg>

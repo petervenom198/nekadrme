@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<rect width="1000" height="760" fill="#eeeae2"/>
+<g font-family="Arial, sans-serif" fill="#242424">
+<text x="36" y="46" font-size="24" letter-spacing="3">NEKADR / ЛОГОТИП</text>
+<text x="36" y="72" font-size="14" fill="#666">Четыре варианта для сайта</text>
+</g>
+<g fill="#faf8f3"><rect x="36" y="96" width="450" height="300" rx="8"/><rect x="514" y="96" width="450" height="300" rx="8"/><rect x="36" y="420" width="450" height="300" rx="8"/></g>
+<rect x="514" y="420" width="450" height="300" rx="8" fill="#202020"/>
+<g transform="translate(261 225)" fill="none" stroke="#202020" stroke-width="3">
+<path d="M-65 -43v-21h22 M43 -64h22v21 M65 43v21H43 M-43 64h-22V43"/>
+<path d="M-28 38v-76l56 76v-76" stroke-width="8" stroke-linejoin="round"/>
+</g>
+<g transform="translate(739 225)" fill="none" stroke="#202020" stroke-width="3">
+<circle r="57"/><path d="M0 -57 -30 -5 0 47 M49 -28 -11 -28 -41 24 M49 28 19 -24 -41 -24 M0 57 30 5 0 -47 M-49 28 11 28 41 -24 M-49 -28 -19 24 41 24"/>
+</g>
+<g transform="translate(261 553)" fill="#202020" text-anchor="middle" font-family="Georgia, serif">
+<text y="12" font-size="56" letter-spacing="-4">nekadr.</text>
+<path d="M-83 28h166" stroke="#202020" stroke-width="1"/>
+<text y="46" font-family="Arial,sans-serif" font-size="9" letter-spacing="4">PHOTOGRAPHY</text>
+</g>
+<g transform="translate(739 552)" fill="none" stroke="#f4f0e8" stroke-width="2.5">
+<rect x="-72" y="-49" width="144" height="98" rx="5"/>
+<path d="M-56 -32h18 M38 32h18 M-30 27V-27l39 54v-54 M24 -27v54m0-26 24-28M24 -1l26 28" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="16" fill="#242424">
+<text x="56" y="364">01 / Монограмма N</text>
+<text x="534" y="364">02 / Диафрагма</text>
+<text x="56" y="688">03 / Типографика</text>
+<text x="534" y="688" fill="#f4f0e8">04 / Кадр NK</text>
+</g>
+</svg>

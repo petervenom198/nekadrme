@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ec">
+  <meta name="description" content="Екатерина, фотограф в Белорецке. Портретные съёмки и love story. Запись на съёмку через WhatsApp.">
+  <title>NEKADR — Екатерина, фотограф в Белорецке</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="player.css">
+  <script src="player.js" defer></script>
+  <script src="editing-player.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="nav wrap">
+      <a class="brand" href="#top" aria-label="NEKADR, на главную">
+        <img class="brand-logo" src="assets/nekadr-logo.svg" alt="" width="140" height="52">
+      </a>
+      <nav class="links" aria-label="Основная навигация">
+        <a href="#portfolio">Портфолио</a><a href="#services">Съёмки</a><a href="#editing">Монтаж</a><a href="#prices">Прайс</a><a href="#about">Обо мне</a>
+      </nav>
+      <a class="nav-cta" href="#booking">Записаться <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </div>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Мобильная навигация" hidden>
+      <a href="#portfolio">Портфолио</a><a href="#services">Съёмки</a><a href="#editing">Монтаж</a><a href="#prices">Прайс</a><a href="#about">Обо мне</a><a href="#booking">Записаться ↗</a>
+    </nav>
+  </header>
+  <div id="menu-backdrop" class="menu-backdrop" hidden></div>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="accent-line"></span> ЕКАТЕРИНА · ФОТОГРАФ</p>
+        <h1 id="hero-heading">Портреты<br><em>с характером.</em></h1>
+        <p class="intro">Люди, настроение и немного хаоса. Снимаю живые истории в Белорецке — так, чтобы в кадре вы узнали себя.</p>
+        <div class="hero-actions">
+          <a class="button dark" href="#booking">Записаться на съёмку <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#portfolio">Смотреть работы <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Белорецк, Башкортостан</div>
+      </div>
+      <div class="hero-visual">
+        <img id="hero-image" role="button" tabindex="0" aria-label="Открыть фотографию: У воды" src="assets/web/instagram-1-1.jpg" alt="Чёрно-белый портрет у воды" fetchpriority="high">
+        <div class="visual-shade"></div>
+        <div class="frame-top"><span>NEKADR / PHOTO</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/><circle cx="12" cy="12" r="2"/></svg></div>
+        <div class="frame-bottom">
+          <div class="frame-info" aria-live="polite"><span id="slide-count">01 / 06</span><strong id="slide-title">У воды</strong></div>
+          <div class="slide-controls"><button id="prev" aria-label="Предыдущий кадр">←</button><button id="next" aria-label="Следующий кадр">→</button></div>
+        </div>
+      </div>
+    </section>
+    <div class="hero-rule wrap"><span>ПОРТРЕТ · LOVE STORY · EDITORIAL</span><span>ФОТОИСТОРИИ / 01</span></div>
+
+    <section id="portfolio" class="section wrap">
+      <div class="section-head reveal">
+        <div><p class="eyebrow"><span class="accent-line"></span> 01 / ПОРТФОЛИО</p><h2>Избранные кадры<span class="dot">.</span></h2></div>
+        <p class="section-note">Взгляд, движение, свет.<br>Выберите направление съёмки.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Фильтр портфолио">
+        <button class="filter active" data-filter="all" aria-pressed="true">Все кадры</button>
+        <button class="filter" data-filter="portrait" aria-pressed="false">Портрет</button>
+        <button class="filter" data-filter="editorial" aria-pressed="false">Editorial</button>
+        <button class="filter" data-filter="couple" aria-pressed="false">Love story</button>
+      </div>
+      <div class="gallery" id="gallery"></div>
+
+    </section>
+
+    <section id="services" class="services section">
+      <div class="wrap">
+        <div class="section-head reveal"><div><p class="eyebrow"><span class="accent-line"></span> 02 / СЪЁМКИ</p><h2>Форматы съёмки<span class="dot">.</span></h2></div></div>
+        <div class="service-grid">
+          <article class="service reveal"><span class="service-num">01</span><h3>Портрет</h3><p>Индивидуальная история в студии или на улице. Подберём настроение и образы вместе.</p><a href="#booking" data-service="Портрет">Обсудить съёмку ↗</a></article>
+          <article class="service reveal"><span class="service-num">02</span><h3>Love story</h3><p>Съёмка для двоих, где важны ваши жесты, взгляды и настоящее взаимодействие.</p><a href="#booking" data-service="Love story">Обсудить съёмку ↗</a></article>
+          <article class="service reveal"><span class="service-num">03</span><h3>Editorial</h3><p>Выразительные образы, игра со светом и немного модной эстетики.</p><a href="#booking" data-service="Editorial">Обсудить съёмку ↗</a></article>
+        </div>
+      </div>
+    </section>
+    <section id="editing" class="section wrap">
+      <div class="section-head reveal">
+        <div><p class="eyebrow"><span class="accent-line"></span> 03 / ВИДЕОМОНТАЖ</p><h2>Примеры монтажа<span class="dot">.</span></h2></div>
+        <p class="section-note">Три примера видеомонтажа.</p>
+      </div>
+      <div class="editing-grid">
+        <article class="editing-card">
+          <video controls playsinline preload="metadata" aria-label="Пример монтажа 1" src="assets/reels/reel-1.mp4"></video>
+          <div class="editing-caption"><h3>Монтаж 01</h3><button type="button" class="text-link" data-player-track="1">В плеере ↗</button></div>
+        </article>
+        <article class="editing-card">
+          <video controls playsinline preload="metadata" aria-label="Монтаж 02" src="assets/spider.mp4"></video>
+          <div class="editing-caption"><h3>Монтаж 02</h3><button type="button" class="text-link" data-player-track="0">В плеере ↗</button></div>
+        </article>
+        <article class="editing-card">
+          <video controls playsinline preload="metadata" aria-label="Пример монтажа 3" src="assets/reels/reel-3.mp4"></video>
+          <div class="editing-caption"><h3>Монтаж 03</h3><button type="button" class="text-link" data-player-track="3">В плеере ↗</button></div>
+        </article>
+      </div>
+    </section>
+    <section id="prices" class="section wrap">
+      <div class="section-head reveal"><div><p class="eyebrow"><span class="accent-line"></span> 04 / ПРАЙС</p><h2>Стоимость<span class="dot">.</span></h2></div></div>
+      <div class="price-grid">
+        <article class="price-card">
+          <h3>Фотосессия</h3><p class="price-amount">2 500 ₽</p><p>За всю фотосессию.</p>
+          <ul><li>Консультация и помощь с образом и идеями</li><li>Помощь в выборе локации</li><li>Съёмка в комфортном темпе</li><li>Ретушь и цветокоррекция 20–40 фотографий</li><li>Готовые фото за 7–14 дней</li></ul>
+          <a class="text-link" href="#booking">Записаться ↗</a>
+        </article>
+        <article class="price-card">
+          <h3>Видеомонтаж</h3><p class="price-amount">от 1 500 ₽</p><p>Цена зависит от объёма, числа кадров и правок.</p>
+          <ul><li>Базовый монтаж без чистки звука</li><li>Reels / Shorts до 1 минуты</li><li>Переходы и зумы</li><li>Базовая цветокоррекция</li><li>Подбор и синхронизация музыки</li><li>Лёгкие титры</li></ul>
+          <a class="text-link" href="#booking">Обсудить монтаж ↗</a>
+        </article>
+      </div>
+      <p class="section-note">Дополнительные фотографии, экспресс-обработка, печать, аренда студии и сложные эффекты обсуждаются отдельно.</p>
+    </section>
+    <section id="about" class="section wrap about reveal">
+      <div class="section-head">
+        <div><p class="eyebrow"><span class="accent-line"></span> 05 / ОБО МНЕ</p><h2>Привет, я Екатерина<span class="dot">.</span></h2></div>
+      </div>
+      <div class="about-content">
+        <p class="about-text">Я фотограф из Белорецка. Мне близки естественные эмоции, выразительный свет и кадры, в которых остаётся характер человека. Помогу придумать образ и почувствовать себя свободнее перед камерой.</p>
+        <div class="about-mark" aria-hidden="true"><img src="assets/nekadr-logo.svg" alt="" width="190" height="70"></div>
+      </div>
+    </section>
+    <section id="booking" class="booking">
+      <div class="wrap booking-inner reveal">
+        <div><p class="eyebrow"><span class="accent-line"></span> ЗАПИСЬ НА СЪЁМКУ</p><h2>Создадим вашу<br><em>историю?</em></h2></div>
+        <div class="booking-actions"><p>Напишите, какой формат вам интересен, и мы обсудим детали.</p>
+          <div class="booking-buttons">
+            <a id="whatsapp" class="button light" href="https://wa.me/message/4CCPHDBQJFMJE1" target="_blank" rel="noopener noreferrer">Написать в WhatsApp <span aria-hidden="true">↗</span></a>
+            <a class="button instagram-button" href="https://www.instagram.com/nekadr.me/" target="_blank" rel="noopener noreferrer">Открыть Instagram <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#top" aria-label="NEKADR, на главную"><img class="brand-logo" src="assets/nekadr-logo.svg" alt="" width="120" height="44"></a><span>Екатерина · Белорецк</span><a href="#top">Наверх ↑</a></footer>
+  <dialog id="lightbox" aria-label="Просмотр фотографии">
+    <button class="close" aria-label="Закрыть">×</button>
+    <img id="lightbox-image" alt="">
+    <div class="lightbox-bar"><button id="lb-prev" aria-label="Предыдущая фотография">←</button><span id="lb-caption"></span><button id="lb-next" aria-label="Следующая фотография">→</button></div>
+  </dialog>
+<div class="music-dock">
+  <button class="music-toggle" type="button" aria-expanded="false" aria-controls="music-panel">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13M9 9l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></svg>
+    <span>Видео</span><span class="music-indicator" aria-hidden="true"></span>
+  </button>
+  <section class="music-panel" id="music-panel" aria-label="Видеоплеер" hidden>
+    <div class="music-head">
+      <div><p class="music-kicker">NEKADR / PLAYER</p><h2>Видеоплеер</h2></div>
+      <button class="music-close" type="button" aria-label="Закрыть плеер">×</button>
+    </div>
+    <div class="music-video"><video id="local-video" src="assets/spider.mp4" preload="metadata" playsinline aria-label="Монтаж 02"></video></div>
+    <div class="music-track"><strong id="music-title">Монтаж 02</strong><span>Локальное видео</span></div>
+    <label class="music-sr" for="music-playlist">Выбрать видео</label>
+    <select id="music-playlist" class="music-playlist">
+      <option value="0">Монтаж 02</option>
+      <option value="1">Монтаж 01</option>
+      <option value="3">Монтаж 03</option>
+    </select>
+    <label class="music-sr" for="music-seek">Позиция воспроизведения</label>
+    <input id="music-seek" class="music-seek" type="range" min="0" max="100" step="0.1" value="0" disabled>
+    <div class="music-times"><span id="music-current">0:00</span><span id="music-duration">0:00</span></div>
+    <div class="music-controls">
+      <button id="music-play" class="music-play" type="button" aria-label="Воспроизвести">▶</button>
+      <button id="music-repeat" class="music-icon" type="button" aria-label="Повтор" aria-pressed="false" title="Повтор">↻</button>
+      <button id="music-mute" class="music-icon" type="button" aria-label="Выключить звук" title="Звук">◖))</button>
+      <label class="music-sr" for="music-volume">Громкость</label>
+      <input id="music-volume" type="range" min="0" max="100" value="75" aria-label="Громкость">
+    </div>
+    <p id="music-status" class="music-status" role="status">Готово к воспроизведению</p>
+  </section>
+</div>
+
+</body>
+</html>
